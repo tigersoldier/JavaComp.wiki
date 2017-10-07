@@ -63,6 +63,9 @@ To run it, `cd` to the repository root directory and run
 script/fix-format.sh -f -c
 ```
 
+Option `-f` tells the scropt to change the files for fixing the style issues.
+`-c` means only check the files that are changed but not committed yet.
+
 ### AstPrinter
 
 AstPrinter prints the `JCCompilationUnit` of a .java file parsed by javac
