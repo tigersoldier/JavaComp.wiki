@@ -93,3 +93,8 @@ bazel run //src/main/java/org/javacomp/tool:ScopePrinter -- [-f] <java-filename>
 the content of the .java file will be modified by `FileContentFixer` before
 parsing.
 
+
+[bazel]: https://bazel.build/
+[buildifier]: https://github.com/bazelbuild/buildtools
+[google-java-format]: https://github.com/google/google-java-format
+[google-java-style]: https://google.github.io/styleguide/javaguide.html
