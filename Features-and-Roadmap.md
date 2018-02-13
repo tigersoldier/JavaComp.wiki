@@ -12,14 +12,15 @@ JavaComp implements the following features:
 I plan to implement the following features:
 
  * Symbol documentation with javadoc
- * Auto-import
  * Symbol reference
  * Symbol highlight
  * Support build systems (Maven, Gradle, Bazel)
  * Lazy module loading for large code base
- * Support .jar files and .class files
+ * [Done] ~~Auto-import~~
+ * [Done] ~~Support .jar files and .class files~~
+ 
 
-[textDocument/completion]: https://github.com/Microsoft/language-server-protocol/blob/master/protocol.md#textDocument_completion
-[textDocument/signatureHelp]: https://github.com/Microsoft/language-server-protocol/blob/master/protocol.md#textDocument_signatureHelp
-[textDocument/hover]: https://github.com/Microsoft/language-server-protocol/blob/master/protocol.md#textDocument_hover
-[textDocument/definition]: https://github.com/Microsoft/language-server-protocol/blob/master/protocol.md#textDocument_definition
+[textDocument/completion]: https://microsoft.github.io/language-server-protocol/specification#textDocument_completion
+[textDocument/signatureHelp]: https://microsoft.github.io/language-server-protocol/specification#textDocument_signatureHelp
+[textDocument/hover]: https://microsoft.github.io/language-server-protocol/specification#textDocument_hover
+[textDocument/definition]: https://microsoft.github.io/language-server-protocol/specification#textDocument_definition
