@@ -6,13 +6,16 @@ JavaComp implements the following features:
  * Method signature (via [textDocument/signatureHelp])
  * Symbol documentation (via [textDocument/hover])
  * Go to definition (via [textDocument/definition])
+ * Find reference (via [textDocument/reference])
 
 ## Roadmap
 
 I plan to implement the following features:
 
- * Symbol documentation with javadoc
- * Symbol reference
+ * [Partially done] Symbol documentation with javadoc
+   * Convert javadoc format to markdown
+ * [Partially done] Symbol reference
+   * Handle overriding
  * Symbol highlight
  * Support build systems (Maven, Gradle, Bazel)
  * Lazy module loading for large code base
@@ -24,3 +27,4 @@ I plan to implement the following features:
 [textDocument/signatureHelp]: https://microsoft.github.io/language-server-protocol/specification#textDocument_signatureHelp
 [textDocument/hover]: https://microsoft.github.io/language-server-protocol/specification#textDocument_hover
 [textDocument/definition]: https://microsoft.github.io/language-server-protocol/specification#textDocument_definition
+[textDocument/reference]: https://microsoft.github.io/language-server-protocol/specification#textDocument_references
